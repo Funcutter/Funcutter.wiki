@@ -8,4 +8,5 @@ The syntax is like the following:
 }
 ```
 
-There's also `[` or something but i never use it and forgot how it works
+There's also `[` or something but i never use it and forgot how it works<br/>
+There's also `import` statements in the global scope for `.fp-java` files.
